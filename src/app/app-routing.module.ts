@@ -75,6 +75,10 @@ const routes: Routes = [
     path: 'photo-memories',
     loadChildren: () => import('./pages/photo-memories/photo-memories.module').then( m => m.PhotoMemoriesPageModule)
   },
+  {
+    path: 'video-memories',
+    loadChildren: () => import('./pages/video-memories/video-memories.module').then( m => m.VideoMemoriesPageModule)
+  },
 
 
 ];
